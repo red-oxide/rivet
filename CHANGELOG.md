@@ -18,6 +18,8 @@ CalVer: `YY.MINOR.PATCH`, where `YY` is the calendar year.
   inputs, and `flake.lock` is gone. A daily `update-pins` workflow runs
   `tack update` in place of `update-flake-lock`; the dev shell has tack, and
   `just update` / `just look` / `just tack` run it.
+- devfmt only formats Nix, shell, just, TOML, Markdown, JSON and YAML unless
+  told otherwise, so `nix/treefmt.nix` turns on CSS/SCSS and HTML.
 
 ## [26.0.0] - 2026-11-24
 
