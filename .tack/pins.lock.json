@@ -1,9 +1,27 @@
 {
   "$declared": {
-    "nixpkgs": "gh:nixos/nixpkgs/nixos-unstable",
-    "devfmt": "gh:red-oxide/devfmt",
-    "base24-themes": "gh:red-oxide/base24-themes",
-    "tack": "gh:manic-systems/tack"
+    "base24-themes": "github:red-oxide/base24-themes",
+    "devfmt": "github:red-oxide/devfmt",
+    "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
+    "tack": "github:manic-systems/tack"
+  },
+  "base24-themes": {
+    "type": "github",
+    "owner": "red-oxide",
+    "repo": "base24-themes",
+    "rev": "27be1b1061c7ac25f758032d8a2f0c7c539c0b3b",
+    "narHash": "sha256-is2hcZ8moyb7mpZvo4GZnnwl7iwI2hOTbEljHo2otgQ=",
+    "lastModified": 1795941067,
+    "public": true
+  },
+  "devfmt": {
+    "type": "github",
+    "owner": "red-oxide",
+    "repo": "devfmt",
+    "rev": "c277ae1431e7ad2e8c8f86d26f159f29fb5d15c3",
+    "narHash": "sha256-MO4J3ESqRjjFD2FQKLTFaDAB+Gcn2oot9hNQmGQ8Wv0=",
+    "lastModified": 1795936211,
+    "public": true
   },
   "nixpkgs": {
     "type": "github",
@@ -14,31 +32,13 @@
     "lastModified": 1795761588,
     "public": true
   },
-  "devfmt": {
-    "type": "github",
-    "owner": "red-oxide",
-    "repo": "devfmt",
-    "rev": "864bd433077ea8a0460bbb4b3c7e9f967f5fb1f4",
-    "narHash": "sha256-ruFhJ28WscZ8lcmt8JtYoiOf/2564fn4RIjZaZMBnA8=",
-    "lastModified": 1795908343,
-    "public": true
-  },
-  "base24-themes": {
-    "type": "github",
-    "owner": "red-oxide",
-    "repo": "base24-themes",
-    "rev": "da81baaec3402cf4d64e54b3c349368319d359ec",
-    "narHash": "sha256-AowftjiAD7hx7srhBpOT3Z9BCbhDzK/Fi6XOMT8cg7s=",
-    "lastModified": 1795890336,
-    "public": true
-  },
   "tack": {
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "673997981720feebb3870645932b6cfe6657db9f",
-    "narHash": "sha256-iRVnAKvQh5vC76QppovlxTklJf98EA+GYEY91loasy4=",
-    "lastModified": 1795748364,
+    "rev": "056d382c19034d8f17035036da280d33b684319a",
+    "narHash": "sha256-/vlKLlNee7ZIw95mWvyNkEI7vtgykACFGlujcIGhn6o=",
+    "lastModified": 1795937355,
     "public": true
   }
 }
