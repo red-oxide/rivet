@@ -58,7 +58,7 @@ nixpkgs = "nixpkgs"
 
 # The flake's own inputs. flake.nix passes these to devfmt's mkFlake the way
 # flake inputs would be, and [all_follow] points every nested nixpkgs and
-# devfmt (base24-themes', tack's) at ours.
+# devfmt (twinight's, tack's) at ours.
 [inputs.nixpkgs]
 url = "gh:nixos/nixpkgs/nixos-unstable"
 
@@ -66,8 +66,8 @@ url = "gh:nixos/nixpkgs/nixos-unstable"
 url = "gh:red-oxide/devfmt"
 
 # The schemes nix/palette.nix generates sass/_palette.scss from.
-[inputs.base24-themes]
-url = "gh:red-oxide/base24-themes"
+[inputs.twinight]
+url = "gh:red-oxide/twinight"
 
 # The `tack` CLI, for the dev shell.
 [inputs.tack]
