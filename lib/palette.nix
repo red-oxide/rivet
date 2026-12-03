@@ -1,8 +1,8 @@
 # SPDX-FileCopyrightText: 2026 Chris Palmer <chris@red-oxide.org>
 # SPDX-License-Identifier: MIT
 
-# The files `nix run .#generate-palette` writes, from every base24-themes
-# scheme. Pure: it needs only a nixpkgs `lib` and base24-themes' `lib.base24`.
+# The files `nix run .#generate-palette` writes, from every twinight
+# scheme. Pure: it needs only a nixpkgs `lib` and twinight's `lib.base24`.
 #
 #   sass/_palette.scss           one block of --base00 … --base17 per scheme,
 #                                picked by `data-theme` on <html>
@@ -40,13 +40,13 @@ in
 assert lib.assertMsg (themes ? ${default}) "rivet: no base24 scheme named ${default}";
 {
   scss = ''
-    // Generated from red-oxide/base24-themes by `nix run .#generate-palette`.
+    // Generated from red-oxide/twinight by `nix run .#generate-palette`.
     // Do not edit manually. `:root` gets ${default}, for pages without a theme.
 
     ${lib.concatMapStringsSep "\n" block names}'';
 
   check = ''
-    {#- Generated from red-oxide/base24-themes by `nix run .#generate-palette`. -#}
+    {#- Generated from red-oxide/twinight by `nix run .#generate-palette`. -#}
     {#- Do not edit manually. Included by base.html. -#}
     {%- set rivet_themes = [
     ${quoted}

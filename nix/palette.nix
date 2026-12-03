@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: MIT
 
 # rivet's palettes: `nix run .#generate-palette` writes sass/_palette.scss and
-# templates/theme-check.html from every base24-themes scheme (see
+# templates/theme-check.html from every twinight scheme (see
 # lib/palette.nix). Sites pick one with extra.rivet.theme. `nix flake check`
 # fails if either file is stale.
 { inputs, lib, ... }:
@@ -10,7 +10,7 @@
 let
   generated = import ../lib/palette.nix {
     inherit lib;
-    inherit (inputs.base24-themes.lib) base24;
+    inherit (inputs.twinight.lib) base24;
   };
 
   files = {

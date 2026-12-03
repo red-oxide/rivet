@@ -13,6 +13,8 @@ CalVer: `YY.MINOR.PATCH`, where `YY` is the calendar year.
 
 ### Changed
 
+- base24-themes is now twinight: the palette pin is `twinight`
+  (`gh:red-oxide/twinight`), and `just update twinight` refreshes it.
 - The flake's inputs (nixpkgs, devfmt, base24-themes) are pinned with
   [tack](https://github.com/manic-systems/tack) in `.tack/` instead of flake
   inputs, and `flake.lock` is gone. A daily `update-pins` workflow runs
