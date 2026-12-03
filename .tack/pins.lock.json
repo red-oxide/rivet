@@ -9,27 +9,27 @@
     "type": "github",
     "owner": "red-oxide",
     "repo": "base24-themes",
-    "rev": "fd8ddc50530f04b0104636d632f79af72597fd7a",
-    "narHash": "sha256-1znGULYRx5+1/2STJCr1Bga1q9nBvDy4RSHmBz9k83w=",
-    "lastModified": 1796145153,
+    "rev": "b73fc2d4f694b49d381215aa99edd775f947d90e",
+    "narHash": "sha256-9WSm3KPrc5dIQgP08UjWXeBqlWEG/BM0YPCf42+/xDY=",
+    "lastModified": 1796251537,
     "public": true
   },
   "devfmt": {
     "type": "github",
     "owner": "red-oxide",
     "repo": "devfmt",
-    "rev": "12af2b76a3b3544e4abc48dfb03c07e9cae5d617",
-    "narHash": "sha256-nP3D4mHUvJfePvEK65LppgVx82mGQzSWoNrlFXCHijw=",
-    "lastModified": 1796140449,
+    "rev": "ad323587b070707a31fbf0c88d5dfde119947044",
+    "narHash": "sha256-dxA67wwQeoG/vs9i6QirGTGIZn0r2VeTqeQFUYwk1E0=",
+    "lastModified": 1796246498,
     "public": true
   },
   "nixpkgs": {
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-    "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
-    "lastModified": 1795911899,
+    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+    "lastModified": 1796087880,
     "public": true
   },
   "tack": {
