@@ -139,6 +139,10 @@
 }
 
 .scheme {
+  // A column, so the caption sits at the bottom when a row's cards differ
+  // in height.
+  display: flex;
+  flex-direction: column;
   margin: 0;
   overflow: hidden;
   border: 1px solid var(--background-highlight);
@@ -158,6 +162,7 @@
     font-size: 0.875rem;
 
     code {
+      padding: 0;
       background: none;
       color: var(--foreground-muted);
     }
@@ -165,7 +170,9 @@
 }
 
 .scheme-link {
-  display: block;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   color: inherit;
   text-decoration: none;
 
@@ -177,6 +184,7 @@
 }
 
 .scheme-sample {
+  flex: 1;
   padding: 0.75rem;
   font-size: 0.8125rem;
   line-height: 1.5;
