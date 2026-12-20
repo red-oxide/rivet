@@ -51,10 +51,10 @@ github_alerts = true
 
 rivet links three icons that your site provides in `static/`:
 
-| File                   | Used for                              |
+| File | Used for |
 | ---------------------- | ------------------------------------- |
-| `favicon.ico`          | browser tabs, 48×48                   |
-| `favicon.svg`          | browser tabs that take SVG            |
+| `favicon.ico` | browser tabs, 48×48 |
+| `favicon.svg` | browser tabs that take SVG |
 | `apple-touch-icon.png` | iOS home screen and bookmarks, 180×180 |
 
 The theme doesn't ship any, so a site without them gets the browser's default.

@@ -28,8 +28,8 @@ Paragraphs keep to a reading width, whatever the window. A list:
 And a numbered one:
 
 1. Stretch
-2. Throw
-3. Take infield
+1. Throw
+1. Take infield
 
 ### A third-level heading
 
@@ -46,11 +46,11 @@ fn main() {
 
 | Inning | Away | Home |
 | ------ | ---: | ---: |
-| 1      |    0 |    2 |
-| 2      |    1 |    0 |
-| Final  |    4 |    5 |
+| 1 | 0 | 2 |
+| 2 | 1 | 0 |
+| Final | 4 | 5 |
 
----
+______________________________________________________________________
 
 ## Alerts
 

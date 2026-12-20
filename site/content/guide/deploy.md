@@ -18,13 +18,13 @@ it. The one thing to get right is the submodule: a checkout without
 Cloudflare Pages checks out submodules by itself. Create a Pages project from
 the site's repository with:
 
-| Setting                | Value                                                    |
+| Setting | Value |
 | ---------------------- | -------------------------------------------------------- |
-| Framework preset       | Zola                                                     |
-| Build command          | `zola build`                                             |
-| Build output directory | `public`                                                 |
-| Root directory         | the site's directory, if it isn't the repository's root  |
-| `ZOLA_VERSION`         | the Zola you build with locally, 0.23 or newer           |
+| Framework preset | Zola |
+| Build command | `zola build` |
+| Build output directory | `public` |
+| Root directory | the site's directory, if it isn't the repository's root |
+| `ZOLA_VERSION` | the Zola you build with locally, 0.23 or newer |
 
 Pull requests get their own preview URL, which is a good place to look at a
 rivet update before it goes live.

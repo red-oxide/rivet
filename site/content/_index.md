@@ -26,7 +26,7 @@ built from the same commit of rivet that it documents.
   full post.
 - **No JavaScript.** Pages are plain HTML and one stylesheet.
 
-{{ <schemes names={["birdland", "harbor-light", "spangled"]} /> }}
+{{ <schemes names="birdland, harbor-light, spangled" /> }}
 
 All twelve are on the [Colors](@/guide/colors.md#the-schemes) page.
 

@@ -33,17 +33,17 @@ Every color is a CSS custom property, so a site's own `site.scss` can use the
 scheme it's in. The 24 Base24 slots are `--base00` to `--base17`, and rivet
 names the ones it uses:
 
-| Property                                                | Slot                | Used for                        |
+| Property | Slot | Used for |
 | ------------------------------------------------------- | ------------------- | ------------------------------- |
-| `--background`                                          | `base00`            | the page                        |
-| `--background-secondary`                                | `base01`            | inline code and the footer      |
-| `--background-highlight`                                | `base02`            | borders and selection           |
-| `--foreground-muted`                                    | `base04`            | dates, captions and meta lines  |
-| `--foreground`                                          | `base05`            | text                            |
-| `--foreground-bright`, `--foreground-maximum`           | `base06`, `base07`  | headings, and the brightest text |
-| `--red`, `--orange`, `--yellow`, `--green`              | `base08` to `base0B` | accents                         |
-| `--cyan`, `--blue`, `--magenta`, `--gray`               | `base0C` to `base0F` | accents; `--blue` for links     |
-| `--red-bright` … `--magenta-bright`                     | `base12` to `base17` | brighter accents                |
+| `--background` | `base00` | the page |
+| `--background-secondary` | `base01` | inline code and the footer |
+| `--background-highlight` | `base02` | borders and selection |
+| `--foreground-muted` | `base04` | dates, captions and meta lines |
+| `--foreground` | `base05` | text |
+| `--foreground-bright`, `--foreground-maximum` | `base06`, `base07` | headings, and the brightest text |
+| `--red`, `--orange`, `--yellow`, `--green` | `base08` to `base0B` | accents |
+| `--cyan`, `--blue`, `--magenta`, `--gray` | `base0C` to `base0F` | accents; `--blue` for links |
+| `--red-bright` … `--magenta-bright` | `base12` to `base17` | brighter accents |
 
 They follow the scheme of the nearest element with a `data-theme` attribute.
 `<html>` carries the site's, so a block marked with another scheme is drawn in
@@ -62,14 +62,15 @@ site using rivet:
 
 ```
 {{ <schemes /> }}
-{{ <schemes names={["harbor", "harbor-light"]} /> }}
+{{ <schemes names="harbor, harbor-light" /> }}
 {{ <schemes link="themes/" /> }}
 ```
 
 {% endraw %}
 
-With no `names` it shows every scheme rivet has, and `link` makes each card a
-link to that path plus the scheme's name.
+With no `names` it shows every scheme rivet has, in order; `names` picks some,
+separated by commas. `link` makes each card a link to that path plus the
+scheme's name.
 
 ## Where the schemes come from
 

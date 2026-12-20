@@ -63,13 +63,13 @@ remote_md = [{ url = "https://raw.githubusercontent.com/red-oxide/pressbox/maste
 +++
 ```
 
-| Key           | Does                                                                     |
+| Key | Does |
 | ------------- | ------------------------------------------------------------------------ |
-| `url`         | the raw Markdown file to fetch                                           |
-| `strip_title` | drop the `# Title` line and anything above it, like a license header     |
-| `stop_at`     | drop everything from this text on, like `"## License"`                   |
-| `links`       | links to rewrite, like `{ "./docs/usage.md" = "/projects/x/usage/" }`    |
-| `base`        | a prefix for the remaining `./` links, like the repository's blob URL    |
+| `url` | the raw Markdown file to fetch |
+| `strip_title` | drop the `# Title` line and anything above it, like a license header |
+| `stop_at` | drop everything from this text on, like `"## License"` |
+| `links` | links to rewrite, like `{ "./docs/usage.md" = "/projects/x/usage/" }` |
+| `base` | a prefix for the remaining `./` links, like the repository's blob URL |
 
 If the file can't be fetched, the page says so and links to it, and the build
 goes on.
