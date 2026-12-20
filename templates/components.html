@@ -61,7 +61,9 @@ SPDX-License-Identifier: MIT
     {%- if names | trim -%}
         {%- set names = names | split(pat=",") -%}
     {%- else -%}
-        {%- set listed -%}{%- include "scheme-names.html" -%}{%- endset -%}
+        {%- set listed -%}
+            {%- include "scheme-names.html" -%}
+        {%- endset -%}
         {%- set names = listed | trim | split(pat="\n") -%}
     {%- endif -%}
     <div class="schemes">

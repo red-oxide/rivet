@@ -54,7 +54,9 @@ assert lib.assertMsg (themes ? ${default}) "rivet: no base24 scheme named ${defa
   check = ''
     {#- Generated from red-oxide/twinight by `nix run .#generate-palette`. -#}
     {#- Do not edit manually. Included by base.html. -#}
-    {%- set rivet_themes -%}{%- include "scheme-names.html" -%}{%- endset -%}
+    {%- set rivet_themes -%}
+        {%- include "scheme-names.html" -%}
+    {%- endset -%}
     {%- set rivet_themes = rivet_themes | trim | split(pat="\n") -%}
     {%- if rivet.theme | default(value="${default}") not in rivet_themes -%}
         {{ throw(message="extra.rivet.theme: unknown theme '" ~ rivet.theme ~ "'; rivet has " ~ rivet_themes | join(sep=", ")) }}
