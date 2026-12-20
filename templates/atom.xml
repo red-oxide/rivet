@@ -4,7 +4,8 @@ SPDX-License-Identifier: MIT
 -#}
 <?xml version="1.0" encoding="UTF-8"?>
 {#- Zola's built-in atom.xml (0.23.6) plus <icon>/<logo> from
-    extra.rivet.feed_image; see the README. -#}
+    extra.rivet.feed_image, and the full post in every entry: Zola's sends
+    only the summary when a post has a <!-- more --> break. See the README. -#}
 {%- set rivet = config.extra.rivet | default(value={}) -%}
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ lang }}">
     <title>{{ config.title }}
@@ -56,9 +57,8 @@ SPDX-License-Identifier: MIT
         <id>{{ page.permalink | safe }}</id>
         {% if page.summary %}
         <summary type="html">{{ page.summary }}</summary>
-        {% else %}
-        <content type="html" xml:base="{{ page.permalink | escape_xml | safe }}">{{ page.content }}</content>
         {% endif %}
+        <content type="html" xml:base="{{ page.permalink | escape_xml | safe }}">{{ page.content }}</content>
     </entry>
     {%- endfor %}
 </feed>
