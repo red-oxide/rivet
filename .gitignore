@@ -3,6 +3,7 @@
 
 # Zola output
 /public/
+/site/public/
 
 # Nix
 /result

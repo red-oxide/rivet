@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Chris Palmer <chris@red-oxide.org>
 # SPDX-License-Identifier: MIT
 
-# rivet's palettes: `nix run .#generate-palette` writes sass/_palette.scss and
-# templates/theme-check.html from every twinight scheme (see
-# lib/palette.nix). Sites pick one with extra.rivet.theme. `nix flake check`
-# fails if either file is stale.
+# rivet's palettes: `nix run .#generate-palette` writes sass/_palette.scss,
+# templates/scheme-names.html and templates/theme-check.html from every
+# twinight scheme (see lib/palette.nix). Sites pick one with extra.rivet.theme.
+# `nix flake check` fails if any of them is stale.
 { inputs, lib, ... }:
 
 let
@@ -15,6 +15,7 @@ let
 
   files = {
     "sass/_palette.scss" = generated.scss;
+    "templates/scheme-names.html" = generated.names;
     "templates/theme-check.html" = generated.check;
   };
 in

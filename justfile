@@ -26,3 +26,17 @@ tack *args:
 
 palette:
     nix run .#generate-palette
+
+# The website (site/, rivet.red-oxide.org) builds with the Zola in the `site`
+# dev shell; CI checks it is the version Cloudflare Pages builds with.
+# site/themes/rivet is a link to this repository, so the site shows the theme
+# as it is in the working tree.
+zola := "nix develop .#site --command zola --root site"
+
+# Serve the website at http://127.0.0.1:1111, rebuilding on changes
+site-serve:
+    {{ zola }} serve
+
+# Build the website into site/public
+site-build:
+    {{ zola }} build
