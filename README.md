@@ -87,7 +87,7 @@ Sites also provide `favicon.ico`, `favicon.svg` and `apple-touch-icon.png` in
 | `blog-post.html` | dated posts with reading time and tags |
 | `project.html` | pages that append remote Markdown (`remote_md`) |
 | `components.html` | the `remote_md` component (see the file for args) |
-| `atom.xml` | Zola's feed, plus `feed_image` as `<icon>`/`<logo>` |
+| `atom.xml` | Zola's feed with the full post in every entry (and the summary, when there's a `<!-- more -->` break), plus `feed_image` as `<icon>`/`<logo>` |
 | `taxonomy_*.html` | tag lists |
 | `nav.html`, `footer.html`, `404.html` | built from `[extra.rivet]` |
 

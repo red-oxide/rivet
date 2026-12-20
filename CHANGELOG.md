@@ -11,6 +11,13 @@ CalVer: `YY.MINOR.PATCH`, where `YY` is the calendar year.
 
 ## [Unreleased]
 
+### Fixed
+
+- The Atom feed carries the full post in every entry. Zola's own template, which
+  rivet's started from, sends only the summary for a post with a
+  `<!-- more -->` break, so feed readers showed just the opening paragraph;
+  the summary is still there as `<summary>`.
+
 ### Changed
 
 - base24-themes is now twinight: the palette pin is `twinight`
