@@ -10,9 +10,13 @@
 version = 1
 
 [[annotations]]
-SPDX-FileCopyrightText  = "2026 Chris Palmer <chris@red-oxide.org>"
+SPDX-FileCopyrightText = "2026 Chris Palmer <chris@red-oxide.org>"
 SPDX-License-Identifier = "MIT"
-path                    = ["sass/_palette.scss", "templates/scheme-names.html", "templates/theme-check.html"]
+path = [
+  "sass/_palette.scss",
+  "templates/scheme-names.html",
+  "templates/theme-check.html",
+]
 
 # Written by tack.
 [[annotations]]
