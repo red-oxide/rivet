@@ -1,0 +1,26 @@
+// SPDX-FileCopyrightText: 2026 Chris Palmer <chris@red-oxide.org>
+// SPDX-License-Identifier: MIT
+
+// rivet.red-oxide.org's rules on top of rivet (extra.rivet.site_css): the
+// guide's step numbers and links, as on pressbox.red-oxide.org.
+
+.guide-step-number {
+  margin: 0 0 0.25rem;
+  color: var(--orange);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+}
+
+.guide-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--background-highlight);
+
+  .guide-next {
+    margin-left: auto;
+  }
+}

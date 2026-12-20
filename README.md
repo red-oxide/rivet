@@ -10,6 +10,9 @@ The [Zola](https://www.getzola.org) theme shared by
 [red-oxide.org](https://red-oxide.org): a terminal-flavored layout in the
 [twinight](https://github.com/red-oxide/twinight) palettes.
 
+**[Documentation →](https://rivet.red-oxide.org)**, built with rivet from
+`site/`.
+
 ## Using it
 
 Add it as a submodule and name it in `zola.toml`:
@@ -86,13 +89,24 @@ Sites also provide `favicon.ico`, `favicon.svg` and `apple-touch-icon.png` in
 | `section.html` | section with its pages listed |
 | `blog-post.html` | dated posts with reading time and tags |
 | `project.html` | pages that append remote Markdown (`remote_md`) |
-| `components.html` | the `remote_md` component (see the file for args) |
+| `components.html` | the `remote_md` and `schemes` components (see the file for args) |
 | `atom.xml` | Zola's feed with the full post in every entry (and the summary, when there's a `<!-- more -->` break), plus `feed_image` as `<icon>`/`<logo>` |
 | `taxonomy_*.html` | tag lists |
 | `nav.html`, `footer.html`, `404.html` | built from `[extra.rivet]` |
 
 A site overrides any of them by putting a file with the same name in its own
 `templates/`. `base.html` has an empty `head` block for extra tags.
+
+### Website
+
+`site/` is [rivet.red-oxide.org](https://rivet.red-oxide.org), deployed by
+Cloudflare Pages from master. `site/themes/rivet` links to the repository root,
+so it always shows the theme in the same commit:
+
+```sh
+just site-serve   # http://127.0.0.1:1111
+just site-build   # into site/public
+```
 
 ## License
 

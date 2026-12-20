@@ -11,6 +11,13 @@ CalVer: `YY.MINOR.PATCH`, where `YY` is the calendar year.
 
 ## [Unreleased]
 
+### Added
+
+- A `schemes` component: a preview card for each color scheme, drawn in that
+  scheme, for all of them or the ones named, optionally linking each to a page.
+- [rivet.red-oxide.org](https://rivet.red-oxide.org), the documentation, built
+  with rivet from `site/`.
+
 ### Fixed
 
 - The Atom feed carries the full post in every entry. Zola's own template, which
@@ -20,6 +27,9 @@ CalVer: `YY.MINOR.PATCH`, where `YY` is the calendar year.
 
 ### Changed
 
+- The color custom properties (`--background`, `--blue` and the rest) are
+  declared on every `[data-theme]` element as well as `:root`, so a block
+  marked with another scheme is drawn in that scheme's colors.
 - base24-themes is now twinight: the palette pin is `twinight`
   (`gh:red-oxide/twinight`), and `just update twinight` refreshes it.
 - The flake's inputs (nixpkgs, devfmt, base24-themes) are pinned with

@@ -45,3 +45,63 @@ SPDX-License-Identifier: MIT
         <p><em>Couldn't load <a href="{{ url }}">{{ url }}</a>.</em></p>
     {%- endif -%}
 {%- endcomponent remote_md -%}
+{#-
+    schemes: a preview card for each color scheme, drawn in that scheme with
+    data-theme, so it shows the scheme in rivet's own colors.
+
+        {{ <schemes /> }}                          every scheme rivet ships
+        {{ <schemes names="harbor, harbor-light" /> }}
+        {{ <schemes link="themes/" /> }}           each card links to themes/<name>/
+
+        names  the schemes to show, in order, separated by commas; empty for
+               all of them, in scheme-names.html's order
+        link   a path that, with the name and a "/" added, each card links to
+-#}
+{%- component schemes(names: string = "", link: string = "") -%}
+    {%- if names | trim -%}
+        {%- set names = names | split(pat=",") -%}
+    {%- else -%}
+        {%- set listed -%}
+            {%- include "scheme-names.html" -%}
+        {%- endset -%}
+        {%- set names = listed | trim | split(pat="\n") -%}
+    {%- endif -%}
+    <div class="schemes">
+        {%- for name in names %}
+            {%- set name = name | trim %}
+            {%- set label = name | replace(from="-", to=" ") | title %}
+            <figure class="scheme" data-theme="{{ name }}">
+                <div class="scheme-sample" aria-hidden="true">
+                    <p class="scheme-bar">
+                        <span class="scheme-title">ballpark</span>
+                        <span class="scheme-nav">about</span>
+                        <span class="scheme-nav">blog</span>
+                    </p>
+                    <p class="scheme-heading">Opening day</p>
+                    <p class="scheme-text">
+                        Gates open at <span class="scheme-number">5:05</span>, and the
+                        <span class="scheme-anchor">lineup</span> is posted.
+                    </p>
+                    <p class="scheme-code">
+                        <span class="scheme-keyword">let</span> <span class="scheme-function">pitch</span> = <span class="scheme-string">"slider"</span>;
+                    </p>
+                    <p class="scheme-swatches">
+                        {%- for slot in ["00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "0A", "0B", "0C", "0D", "0E", "0F", "10", "11", "12", "13", "14", "15", "16", "17"] %}
+                            <span class="swatch-{{ slot }}"></span>
+                        {%- endfor %}
+                    </p>
+                </div>
+                <figcaption>
+                    <strong>
+                        {%- if link -%}
+                            <a class="scheme-link" href="{{ get_url(path=link ~ name) }}/">{{ label }}</a>
+                        {%- else -%}
+                            {{ label }}
+                        {%- endif -%}
+                    </strong>
+                    <code>{{ name }}</code>
+                </figcaption>
+            </figure>
+        {%- endfor %}
+    </div>
+{%- endcomponent schemes -%}

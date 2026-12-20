@@ -4,7 +4,11 @@
 // Semantic colors and layout tokens. Colors map onto _palette.scss
 // (`--base00` … `--base17`, generated from twinight).
 
-:root {
+// The colors are declared again on every [data-theme] element, so one nested
+// in the page (a scheme preview, say) gets its scheme's colors and not the
+// page's: a custom property set from var() is resolved where it's declared.
+:root,
+[data-theme] {
   --background: var(--base00);
   --background-secondary: var(--base01);
   --background-highlight: var(--base02);
@@ -29,7 +33,9 @@
   --cyan-bright: var(--base15);
   --blue-bright: var(--base16);
   --magenta-bright: var(--base17);
+}
 
+:root {
   --font-mono:
     "SFMono-Regular", "Cascadia Mono", "Cascadia Code", "Roboto Mono",
     "DejaVu Sans Mono", monospace;
