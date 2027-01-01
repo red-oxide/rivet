@@ -36,9 +36,9 @@
     "type": "github",
     "owner": "red-oxide",
     "repo": "twinight",
-    "rev": "8f27597a02c9bbdfe9e524980f724fecf0f47799",
-    "narHash": "sha256-p3HKwHvlMGKono3FNusPhByrhthnglXilXFOaLC3GvM=",
-    "lastModified": 1798703518,
+    "rev": "08f7f349652d032a1569d8e64e73b06eafe67f2d",
+    "narHash": "sha256-P1DG6p2W1QEu5mCmdExANJ3dHhDwCuk2NcSTIJZ4y9A=",
+    "lastModified": 1798825926,
     "public": true
   }
 }

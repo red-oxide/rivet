@@ -13,6 +13,10 @@ CalVer: `YY.MINOR.PATCH`, where `YY` is the calendar year.
 
 ### Added
 
+- Fourteen more color schemes, from twinight's seven new themes: `twinight`,
+  `scorecard`, `rain-delay`, `cactus`, `grapefruit`, `barnstorm` and
+  `blue-ridge`, each with a `-light` variant. Any of them can be a site's
+  `extra.rivet.theme`.
 - A `schemes` component: a preview card for each color scheme, drawn in that
   scheme, for all of them or the ones named, optionally linking each to a page.
 - [rivet.red-oxide.org](https://rivet.red-oxide.org), the documentation, built

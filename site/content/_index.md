@@ -15,8 +15,8 @@ runs [chris.palmerlife.online](https://chris.palmerlife.online),
 [pressbox.red-oxide.org](https://pressbox.red-oxide.org) and this site, which is
 built from the same commit of rivet that it documents.
 
-- **Twelve color schemes**, a dark and a light variant of six twinight themes,
-  picked with one setting. An unknown name fails the build.
+- **Twenty-six color schemes**, a dark and a light variant of thirteen twinight
+  themes, picked with one setting. An unknown name fails the build.
 - **Two styles** over the same layout: **dugout**, with home plate, bases and
   baseballs, and **terminal**, with shell prompts.
 - **Everything in `zola.toml`**: navigation, footer links, a hero image, recent
@@ -28,7 +28,7 @@ built from the same commit of rivet that it documents.
 
 {{ <schemes names="birdland, harbor-light, spangled" /> }}
 
-All twelve are on the [Colors](@/guide/colors.md#the-schemes) page.
+All twenty-six are on the [Colors](@/guide/colors.md#the-schemes) page.
 
 ## Get started
 
