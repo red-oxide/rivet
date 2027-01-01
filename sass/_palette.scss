@@ -1,6 +1,64 @@
 // Generated from red-oxide/twinight by `nix run .#generate-palette`.
 // Do not edit manually. `:root` gets birdland, for pages without a theme.
 
+// Barnstorm
+[data-theme="barnstorm"] {
+  color-scheme: dark;
+  --base00: #1c1914;
+  --base01: #24201a;
+  --base02: #383127;
+  --base03: #5c5244;
+  --base04: #a29887;
+  --base05: #e8dcc4;
+  --base06: #f1e8d6;
+  --base07: #faf5ea;
+  --base08: #d86755;
+  --base09: #d88a4e;
+  --base0A: #d4b053;
+  --base0B: #8faa6e;
+  --base0C: #86b3a8;
+  --base0D: #8ea4c9;
+  --base0E: #b48aa8;
+  --base0F: #b99470;
+  --base10: #16130e;
+  --base11: #120f0a;
+  --base12: #f4806d;
+  --base13: #eeca6d;
+  --base14: #a8c386;
+  --base15: #9fcdc1;
+  --base16: #a7bde3;
+  --base17: #cea3c1;
+}
+
+// Barnstorm Light
+[data-theme="barnstorm-light"] {
+  color-scheme: light;
+  --base00: #f3ead6;
+  --base01: #ebe0c8;
+  --base02: #ddd0b4;
+  --base03: #a3977f;
+  --base04: #6a5f4c;
+  --base05: #2a241b;
+  --base06: #1f1a14;
+  --base07: #15120d;
+  --base08: #a84132;
+  --base09: #965111;
+  --base0A: #7b5e00;
+  --base0B: #536a34;
+  --base0C: #426a61;
+  --base0D: #506383;
+  --base0E: #7c5771;
+  --base0F: #7d5c3c;
+  --base10: #efe6d2;
+  --base11: #ece3cf;
+  --base12: #973124;
+  --base13: #6a5100;
+  --base14: #455c26;
+  --base15: #345c53;
+  --base16: #425574;
+  --base17: #6d4963;
+}
+
 // Birdland
 :root,
 [data-theme="birdland"] {
@@ -118,6 +176,122 @@
   --base17: #9b3368;
 }
 
+// Blue Ridge
+[data-theme="blue-ridge"] {
+  color-scheme: dark;
+  --base00: #151b24;
+  --base01: #1c232e;
+  --base02: #2c3542;
+  --base03: #4f5b6b;
+  --base04: #8d99a8;
+  --base05: #dfe6ea;
+  --base06: #eaf0f3;
+  --base07: #f7fafb;
+  --base08: #e1635b;
+  --base09: #e98f4a;
+  --base0A: #e3c05c;
+  --base0B: #8dba6c;
+  --base0C: #6fc0b6;
+  --base0D: #84aee0;
+  --base0E: #d88ac2;
+  --base0F: #b89a7c;
+  --base10: #0f151e;
+  --base11: #0b1119;
+  --base12: #fd7c73;
+  --base13: #feda77;
+  --base14: #a6d485;
+  --base15: #89dad0;
+  --base16: #9dc8fb;
+  --base17: #f3a3dc;
+}
+
+// Blue Ridge Light
+[data-theme="blue-ridge-light"] {
+  color-scheme: light;
+  --base00: #eef2f5;
+  --base01: #e4e9ee;
+  --base02: #d3dae1;
+  --base03: #96a0aa;
+  --base04: #5b6672;
+  --base05: #1c2430;
+  --base06: #141a23;
+  --base07: #0d1117;
+  --base08: #b3403b;
+  --base09: #a15200;
+  --base0A: #7f6400;
+  --base0B: #4a7129;
+  --base0C: #23736b;
+  --base0D: #446995;
+  --base0E: #944f82;
+  --base0F: #7c6247;
+  --base10: #eaeef1;
+  --base11: #e7ebee;
+  --base12: #a2302d;
+  --base13: #6e5600;
+  --base14: #3c6219;
+  --base15: #0c645d;
+  --base16: #365b86;
+  --base17: #844173;
+}
+
+// Cactus
+[data-theme="cactus"] {
+  color-scheme: dark;
+  --base00: #1f1713;
+  --base01: #281e19;
+  --base02: #3b2d25;
+  --base03: #64503f;
+  --base04: #a38f80;
+  --base05: #efe2d0;
+  --base06: #f6ecdf;
+  --base07: #fdf8f0;
+  --base08: #e0604a;
+  --base09: #e3875a;
+  --base0A: #e6b84f;
+  --base0B: #7fb069;
+  --base0C: #9ec4a8;
+  --base0D: #7fb0d8;
+  --base0E: #e07a9e;
+  --base0F: #c9a27e;
+  --base10: #19110e;
+  --base11: #150d09;
+  --base12: #fc7962;
+  --base13: #ffd371;
+  --base14: #97ca81;
+  --base15: #b7dec1;
+  --base16: #98caf3;
+  --base17: #fc93b7;
+}
+
+// Cactus Light
+[data-theme="cactus-light"] {
+  color-scheme: light;
+  --base00: #f6efe3;
+  --base01: #eee5d6;
+  --base02: #e0d4c0;
+  --base03: #a6998a;
+  --base04: #6b5d50;
+  --base05: #2a201a;
+  --base06: #1f1813;
+  --base07: #140f0c;
+  --base08: #b33d2a;
+  --base09: #a04e23;
+  --base0A: #816000;
+  --base0B: #45702f;
+  --base0C: #4c6d55;
+  --base0D: #3e6a8d;
+  --base0E: #a24769;
+  --base0F: #815f3f;
+  --base10: #f2ebdf;
+  --base11: #efe8dc;
+  --base12: #a22c1a;
+  --base13: #705300;
+  --base14: #376120;
+  --base15: #3e5f47;
+  --base16: #305c7e;
+  --base17: #92385b;
+}
+
 // Eastern Shore
 [data-theme="eastern-shore"] {
   color-scheme: dark;
@@ -174,6 +348,64 @@
   --base15: #346065;
   --base16: #3e5c7e;
   --base17: #904343;
+}
+
+// Grapefruit
+[data-theme="grapefruit"] {
+  color-scheme: dark;
+  --base00: #11201f;
+  --base01: #172927;
+  --base02: #253d3a;
+  --base03: #46615d;
+  --base04: #92aaa6;
+  --base05: #e8efe9;
+  --base06: #f2f6f2;
+  --base07: #fbfdfb;
+  --base08: #f0706a;
+  --base09: #f59a52;
+  --base0A: #f0cf65;
+  --base0B: #72c27d;
+  --base0C: #4fc4bf;
+  --base0D: #73b3e8;
+  --base0E: #f08cc0;
+  --base0F: #d7b894;
+  --base10: #0b1a19;
+  --base11: #071615;
+  --base12: #ff938c;
+  --base13: #ffe79b;
+  --base14: #8bdc96;
+  --base15: #6cded9;
+  --base16: #91ccff;
+  --base17: #ffafd7;
+}
+
+// Grapefruit Light
+[data-theme="grapefruit-light"] {
+  color-scheme: light;
+  --base00: #fbf6ee;
+  --base01: #f3ece0;
+  --base02: #e6dccb;
+  --base03: #a99e8e;
+  --base04: #6b6254;
+  --base05: #1a2a28;
+  --base06: #13201f;
+  --base07: #0c1514;
+  --base08: #b64240;
+  --base09: #a35500;
+  --base0A: #7f6700;
+  --base0B: #2c783b;
+  --base0C: #007773;
+  --base0D: #326e9c;
+  --base0E: #a34b7b;
+  --base0F: #7f6545;
+  --base10: #f7f2ea;
+  --base11: #f4efe7;
+  --base12: #a53232;
+  --base13: #6e5900;
+  --base14: #1a692d;
+  --base15: #006764;
+  --base16: #225f8c;
+  --base17: #933c6c;
 }
 
 // Harbor
@@ -234,6 +466,64 @@
   --base17: #814372;
 }
 
+// Rain Delay
+[data-theme="rain-delay"] {
+  color-scheme: dark;
+  --base00: #1b2025;
+  --base01: #222830;
+  --base02: #323a44;
+  --base03: #56606c;
+  --base04: #8e99a6;
+  --base05: #d6dde3;
+  --base06: #e6ebef;
+  --base07: #f5f7f9;
+  --base08: #d98c86;
+  --base09: #d9a27a;
+  --base0A: #f2c94c;
+  --base0B: #93b88f;
+  --base0C: #8fbcbb;
+  --base0D: #8fa9c9;
+  --base0E: #b39ac4;
+  --base0F: #b0a28f;
+  --base10: #151a1f;
+  --base11: #11161a;
+  --base12: #f4a59e;
+  --base13: #ffe6a1;
+  --base14: #acd2a8;
+  --base15: #a8d6d5;
+  --base16: #a8c2e3;
+  --base17: #cdb3de;
+}
+
+// Rain Delay Light
+[data-theme="rain-delay-light"] {
+  color-scheme: light;
+  --base00: #eef1f3;
+  --base01: #e5e9ec;
+  --base02: #d5dbe0;
+  --base03: #98a1aa;
+  --base04: #5c6670;
+  --base05: #1f262d;
+  --base06: #171c22;
+  --base07: #0f1317;
+  --base08: #985450;
+  --base09: #8c5c38;
+  --base0A: #7f6400;
+  --base0B: #4f6f4b;
+  --base0C: #466e6e;
+  --base0D: #526985;
+  --base0E: #755f84;
+  --base0F: #716554;
+  --base10: #eaedef;
+  --base11: #e7eaec;
+  --base12: #884642;
+  --base13: #6e5600;
+  --base14: #41613d;
+  --base15: #386060;
+  --base16: #445b76;
+  --base17: #675175;
+}
+
 // Red Oxide
 [data-theme="red-oxide"] {
   color-scheme: dark;
@@ -292,6 +582,64 @@
   --base17: #933e45;
 }
 
+// Scorecard
+[data-theme="scorecard"] {
+  color-scheme: dark;
+  --base00: #10201a;
+  --base01: #162a22;
+  --base02: #24402f;
+  --base03: #456452;
+  --base04: #93ab9d;
+  --base05: #eef0e6;
+  --base06: #f6f7f0;
+  --base07: #ffffff;
+  --base08: #ff6b5a;
+  --base09: #ffb347;
+  --base0A: #f4d35e;
+  --base0B: #b5dc7a;
+  --base0C: #8fd3d0;
+  --base0D: #8ab4f8;
+  --base0E: #e39ad5;
+  --base0F: #c9a27a;
+  --base10: #0a1a14;
+  --base11: #061610;
+  --base12: #ff9b8c;
+  --base13: #ffe796;
+  --base14: #cff794;
+  --base15: #a9edea;
+  --base16: #b0ceff;
+  --base17: #feb3ef;
+}
+
+// Scorecard Light
+[data-theme="scorecard-light"] {
+  color-scheme: light;
+  --base00: #f6f1e3;
+  --base01: #eee7d4;
+  --base02: #e0d6bd;
+  --base03: #a39b86;
+  --base04: #6b6556;
+  --base05: #2b2b2b;
+  --base06: #1f1f1f;
+  --base07: #121212;
+  --base08: #bc3429;
+  --base09: #8f5c00;
+  --base0A: #7a6400;
+  --base0B: #507007;
+  --base0C: #30706e;
+  --base0D: #4267a2;
+  --base0E: #905085;
+  --base0F: #82603c;
+  --base10: #f2eddf;
+  --base11: #efeadc;
+  --base12: #ab2119;
+  --base13: #6a5600;
+  --base14: #446100;
+  --base15: #206260;
+  --base16: #345892;
+  --base17: #804276;
+}
+
 // Spangled
 [data-theme="spangled"] {
   color-scheme: dark;
@@ -348,4 +696,62 @@
   --base15: #236075;
   --base16: #2a53b6;
   --base17: #9a2c77;
+}
+
+// Twinight
+[data-theme="twinight"] {
+  color-scheme: dark;
+  --base00: #131522;
+  --base01: #1a1d2d;
+  --base02: #2a2e44;
+  --base03: #4e5474;
+  --base04: #8b90ab;
+  --base05: #e6e1d3;
+  --base06: #f1ede2;
+  --base07: #fbf8f0;
+  --base08: #e8590c;
+  --base09: #f0a830;
+  --base0A: #e9c46a;
+  --base0B: #5fae6e;
+  --base0C: #6cc3c0;
+  --base0D: #7aa2e3;
+  --base0E: #b48ee0;
+  --base0F: #c7845a;
+  --base10: #0e0f1c;
+  --base11: #090b17;
+  --base12: #ff7941;
+  --base13: #ffdf94;
+  --base14: #78c886;
+  --base15: #86ddda;
+  --base16: #92bbfe;
+  --base17: #cda7fb;
+}
+
+// Twinight Light
+[data-theme="twinight-light"] {
+  color-scheme: light;
+  --base00: #f4f0e6;
+  --base01: #ebe6da;
+  --base02: #dcd5c5;
+  --base03: #9c968a;
+  --base04: #625d55;
+  --base05: #1d1f2c;
+  --base06: #151722;
+  --base07: #0d0e16;
+  --base08: #b24000;
+  --base09: #8b5c00;
+  --base0A: #806200;
+  --base0B: #28743b;
+  --base0C: #14716f;
+  --base0D: #43669f;
+  --base0E: #79569f;
+  --base0F: #925730;
+  --base10: #f0ece2;
+  --base11: #ede9df;
+  --base12: #9b3700;
+  --base13: #6f5400;
+  --base14: #15652d;
+  --base15: #006260;
+  --base16: #35588f;
+  --base17: #6b488f;
 }

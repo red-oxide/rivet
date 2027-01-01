@@ -1,6 +1,6 @@
 +++
 title = "Colors"
-description = "Pick one of the twelve twinight schemes, and use its colors in your own styles."
+description = "Pick one of the twenty-six twinight schemes, and use its colors in your own styles."
 weight = 3
 +++
 
@@ -9,8 +9,8 @@ SPDX-FileCopyrightText: 2026 Chris Palmer <chris@red-oxide.org>
 SPDX-License-Identifier: MIT
 -->
 
-rivet ships every [twinight](https://twinight.red-oxide.org) scheme: six themes,
-each with a dark variant and a `-light` one. A site uses one, named in
+rivet ships every [twinight](https://twinight.red-oxide.org) scheme: thirteen
+themes, each with a dark variant and a `-light` one. A site uses one, named in
 `zola.toml`:
 
 ```toml
