@@ -42,6 +42,7 @@ nav = [
 og_image = { path = "logo-512.png", width = 512, height = 512 }
 recent = { section = "sample/_index.md", count = 3, heading = "Sample posts" }
 site_css = true
+theme = "rain-delay"
 
 [markdown]
 github_alerts = true
